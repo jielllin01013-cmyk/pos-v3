@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POS 系統</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 背景動畫 -->
+  <canvas id="background"></canvas>
+
+  <!-- POS 系統 -->
+  <div class="pos-container">
+    <h1>POS 點餐系統</h1>
+    <div class="menu">
+      <h2>餐點</h2>
+      <div id="menu-list"></div>
+    </div>
+    <div class="cart">
+      <h2>購物車</h2>
+      <ul id="cart-list"></ul>
+      <p id="total">總價：$0</p>
+      <input type="text" id="discount-code" placeholder="輸入折扣碼">
+      <button onclick="applyDiscount()">套用折扣</button>
+      <button onclick="checkout()">付款</button>
+    </div>
+    <div class="receipt" id="receipt"></div>
+  </div>
+
+  <script src="background.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
